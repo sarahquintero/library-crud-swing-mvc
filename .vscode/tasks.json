@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Biblioteca (Windows)",
+      "type": "shell",
+      "command": "${workspaceFolder}\\run.bat",
+      "problemMatcher": ["$javac"]
+    },
+    {
+      "label": "Run Biblioteca (Linux/Mac)",
+      "type": "shell",
+      "command": "bash ${workspaceFolder}/run.sh",
+      "problemMatcher": ["$javac"]
+    }
+  ]
+}
